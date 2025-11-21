@@ -7,8 +7,8 @@
  */
 
 // 1) Primitive typer
-const age: /* TODO type */ = 27;
-const myName: /* TODO type */ = 'Ada';
+const age: number = 27;
+const myName: string = 'Ada';
 const isMember: /* TODO type */ = false;
 const scoreText: /* TODO type */ = `score:${age}`;
 
